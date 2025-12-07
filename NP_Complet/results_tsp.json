@@ -1,0 +1,45 @@
+{
+  "algorithms": [
+    "TSP Bruteforce",
+    "TSP Held-Karp",
+    "TSP 2-opt",
+    "TSP Christofides"
+  ],
+  "test_cases": [
+    8,
+    10,
+    15,
+    25,
+    40
+  ],
+  "data": {
+    "TSP Bruteforce": [
+      0.13987,
+      12.144,
+      null,
+      null,
+      null
+    ],
+    "TSP Held-Karp": [
+      0.102745,
+      0.24165,
+      21.977,
+      null,
+      null
+    ],
+    "TSP 2-opt": [
+      0.0,
+      0.002495,
+      0.04394,
+      0.04217,
+      0.06027
+    ],
+    "TSP Christofides": [
+      0.0,
+      0.023525,
+      0.005205,
+      0.02008,
+      0.07555
+    ]
+  }
+}
